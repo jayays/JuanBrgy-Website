@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <title>Log in | JuanBrgy</title>
+</head>
+<body>
+<div class="auth">
+  <aside class="auth-side">
+    <div>
+      <a href="index.html" class="back-link"><i data-lucide="arrow-left"></i> Back to home</a>
+      <h2>Your Barangay, One Click Away.</h2>
+      <p>One account for document requests, community concerns, and announcements.</p>
+      <ul>
+        <li><i data-lucide="check-circle-2"></i> Track every request from submission to pickup</li>
+        <li><i data-lucide="check-circle-2"></i> Reports and personal details stay private</li>
+        <li><i data-lucide="check-circle-2"></i> Ask JuanAI when you need help</li>
+      </ul>
+    </div>
+    <a href="index.html" class="brand brand-light"><span class="brand-mark"><i data-lucide="map-pin"></i></span><span class="brand-name">JuanBrgy</span></a>
+  </aside>
+  <main class="auth-main">
+    <div class="auth-card">
+      <h1>Welcome back</h1>
+      <p class="auth-sub">Log in to manage your requests and concerns.</p>
+      <div class="notice" id="formNotice" role="status"><i data-lucide="info"></i><span>Your details look good. Saving accounts is not connected yet; it comes in Phase 2 with the database.</span></div>
+      <!-- Phase 2: action will point to a PHP file, and a CSRF token field will be added -->
+      <form action="#" method="post" data-validate novalidate>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input class="input" type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+          <p class="field-error" id="email-error"><i data-lucide="alert-circle"></i><span></span></p>
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <div class="pw-wrap">
+            <input class="input" type="password" id="loginPassword" name="loginPassword" autocomplete="current-password" aria-describedby="loginPassword-error">
+            <button type="button" class="pw-toggle" data-toggle-password="loginPassword" aria-label="Show password"><i data-lucide="eye"></i></button>
+          </div>
+          <p class="field-error" id="loginPassword-error"><i data-lucide="alert-circle"></i><span></span></p>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Log in</button>
+      </form>
+      <p class="auth-switch">New to JuanBrgy? <a href="register.html">Create an account</a></p>
+    </div>
+  </main>
+</div>
+<script src="assets/js/auth.js"></script>
+</body>
+</html>

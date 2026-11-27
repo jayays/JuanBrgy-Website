@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | JuanBrgy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dashboard.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="app">
+
+<!-- ========== SIDEBAR ========== -->
+<aside class="sidebar" id="sidebar" aria-label="Resident navigation">
+  <a href="../index.html" class="brand"><span class="brand-mark"><i data-lucide="map-pin"></i></span><span class="brand-name">JuanBrgy</span></a>
+  <nav class="side-nav">
+    <a href="dashboard.html" class="side-link active" aria-current="page"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+    <a href="#" class="side-link" data-soon="My Profile"><i data-lucide="user"></i> My Profile</a>
+    <a href="#" class="side-link" data-soon="Household Information"><i data-lucide="house"></i> Household Information</a>
+    <a href="#" class="side-link" data-soon="Document Requests"><i data-lucide="file-text"></i> Document Requests</a>
+    <a href="#" class="side-link" data-soon="My Concerns"><i data-lucide="message-square-warning"></i> My Concerns</a>
+    <a href="#" class="side-link" data-soon="Announcements"><i data-lucide="megaphone"></i> Announcements</a>
+    <a href="#" class="side-link" data-soon="Notifications"><i data-lucide="bell"></i> Notifications <span class="count">3</span></a>
+    <a href="#" class="side-link" data-soon="JuanAI"><i data-lucide="bot"></i> JuanAI</a>
+    <a href="#" class="side-link" data-soon="Settings"><i data-lucide="settings"></i> Settings</a>
+  </nav>
+  <div class="side-foot">
+    <a href="../login.html" class="side-link"><i data-lucide="log-out"></i> Logout</a>
+  </div>
+</aside>
+<div class="overlay" id="overlay"></div>
+
+<div class="app-main">
+  <!-- ========== TOP BAR ========== -->
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button>
+    <h1>Dashboard</h1>
+    <div class="topbar-right">
+      <button class="icon-btn" data-soon="Notifications" aria-label="Notifications, 3 unread"><i data-lucide="bell"></i><span class="dot-badge"></span></button>
+      <div class="user-chip"><span class="user-avatar">JD</span><span>Juan Dela Cruz</span></div>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="page-head">
+      <h2>Good day, Juan</h2>
+      <p>Here is what is happening with your requests and your barangay.</p>
+      <span class="sample-note"><i data-lucide="info"></i> Sample data. Real records appear after Phase 2.</span>
+    </div>
+
+    <!-- Verification + quick actions -->
+    <section class="grid grid-2" aria-label="Account status and quick actions">
+      <div class="panel verify">
+        <span class="icon-tile"><i data-lucide="clock"></i></span>
+        <div>
+          <h3>Account verification <span class="badge badge-amber">Pending</span></h3>
+          <p>Barangay staff are checking your residency. Some requests open once you are verified.</p>
+          <p><strong>Purok 3</strong> &middot; Sample Street, [Barangay Name]</p>
+        </div>
+      </div>
+      <div class="grid" style="margin:0">
+        <a href="#" class="quick quick-primary" data-soon="Document Requests"><span class="icon-tile"><i data-lucide="file-plus"></i></span><span>Request a document<small>Clearance, residency, indigency</small></span></a>
+        <a href="#" class="quick" data-soon="My Concerns"><span class="icon-tile tile-green"><i data-lucide="message-square-plus"></i></span><span>Submit a concern<small>Report an issue in your area</small></span></a>
+      </div>
+    </section>
+
+    <!-- Summaries -->
+    <section class="grid grid-3" aria-label="Summary">
+      <div class="panel"><p class="stat-num">2</p><p class="stat-label">Active document requests</p><p class="stat-sub">1 under review, 1 ready for pickup</p></div>
+      <div class="panel"><p class="stat-num">1</p><p class="stat-label">Open concern</p><p class="stat-sub">In progress</p></div>
+      <a href="#" class="quick quick-primary" data-soon="JuanAI" style="align-self:stretch"><span class="icon-tile"><i data-lucide="bot"></i></span><span>Ask JuanAI<small>Get help with barangay services</small></span></a>
+    </section>
+
+    <!-- Requests table + announcements -->
+    <section class="grid grid-2">
+      <div class="panel">
+        <div class="panel-head"><h3>Recent document requests</h3><a href="#" class="link-more" data-soon="Document Requests">View all</a></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Reference</th><th>Document</th><th>Date</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>BRGY-2026-00123</td><td>Barangay Clearance</td><td>Nov 20, 2026</td><td><span class="badge badge-green">Ready for Pickup</span></td></tr>
+              <tr><td>BRGY-2026-00131</td><td>Certificate of Residency</td><td>Nov 22, 2026</td><td><span class="badge badge-blue">Under Review</span></td></tr>
+              <tr><td>BRGY-2026-00098</td><td>Certificate of Indigency</td><td>Nov 3, 2026</td><td><span class="badge badge-gray">Completed</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Announcements</h3><a href="#" class="link-more" data-soon="Announcements">View all</a></div>
+        <ul class="feed">
+          <li class="urgent"><div><span class="badge badge-red">Emergency</span><strong>Sample: Typhoon advisory</strong><small>Nov 23, 2026</small></div></li>
+          <li class="event"><div><strong>Sample: Community clean-up drive</strong><small>Event &middot; Nov 28, 2026</small></div></li>
+          <li><div><strong>Sample: Office hours update</strong><small>Advisory &middot; Nov 18, 2026</small></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- My concerns -->
+    <section class="panel">
+      <div class="panel-head"><h3>My concerns</h3><a href="#" class="link-more" data-soon="My Concerns">View all</a></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Title</th><th>Category</th><th>Submitted</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Broken streetlight<small>Sample Street, Purok 3</small></td><td>Infrastructure</td><td>Nov 19, 2026</td><td><span class="badge badge-amber">In Progress</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../assets/js/dashboard.js"></script>
+</body>
+</html>
